@@ -46,6 +46,6 @@ app.use(pdfToTxt);
 app.use(wordToPdf)
 app.use(express.static(path.join(__dirname, 'public')));
 
-app.listen(8080, () => {
-  console.log('Server is running on port 8080');
+app.listen(8081, () => {
+  console.log('Server is running on port 8081');
 });
